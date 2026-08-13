@@ -1,0 +1,13 @@
+{
+  "call_id": "CALL001",
+  "borrower_id": "B12345",
+  "customer_name": "Ravi",
+  "disposition": "PROMISE_TO_PAY",
+  "commitment_date": "2026-08-15",
+  "commitment_amount": 5000,
+  "reason": "Salary will be credited",
+  "callback_date": null,
+  "callback_time": null,
+  "escalation_required": false,
+  "notes": "Customer confirmed payment."
+}
